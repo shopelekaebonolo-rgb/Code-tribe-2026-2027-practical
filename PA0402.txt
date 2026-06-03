@@ -1,0 +1,15 @@
+Algorithm calculator steps
+
+step 1 - input your variables with numbers
+step 2 - input your numbers in a equation
+step 3 - input Arthmetic operator you want
+step 4 - run it and see your answer
+
+Sorting numbers
+23,8,6,12,50,34
+
+To arrage the numbers from smallest to biggest im going to compare 23 with the other numbers.
+Since 23 is larger than 8 it's goint to go back while 23 moves forward,  23 larger than 6 is going to move
+forward while 6 move back and back again Since it's smaller than 8. 23 larger than 12 it will move forward 
+while 12 moves behind 23. 23 is not smaller than 50  so it will stay behind 50 , 34 is smaller so it will move 
+behind 50.
