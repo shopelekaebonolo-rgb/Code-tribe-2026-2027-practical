@@ -1,0 +1,2 @@
+In programming, an interpreter is a program that reads and executes source code 
+line by line without first converting the entire program into machine code.
