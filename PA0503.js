@@ -1,2 +1,2 @@
-let string = "Bonolo"
-console.log(string)
+let name = "Bonolo"
+console.log(name)
